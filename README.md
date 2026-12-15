@@ -274,7 +274,7 @@ Detailed architecture decision records are available in the [ADR/](ADR/) directo
 
 ## License
 
-Apache 2.0
+Private research and training project. The original code is available under the [MIT License](LICENSE).
 
 ## Credits
 
